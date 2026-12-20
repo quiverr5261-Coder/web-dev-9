@@ -1,0 +1,30 @@
+body {
+    background:linear-gradient(lightblue, lightyellow);
+    text-align: center;
+    min-height: 100vh;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.Treasure {
+    width: 250px;
+    padding: 20px;
+    margin: 50px auto;
+    background-color: lightyellow;
+    border: 4px solid goldenrod;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+
+.Treasure img {
+    width: 200px;
+    height: 180px;
+    object-fit: contain;
+}
+
+.Treasure:hover {
+    background-color: gold;
+    transform: scale(1.1);
+}
